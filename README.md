@@ -69,7 +69,7 @@ First, Clone the repository using GitHub website or git in Terminal
 2. Run `docker pull pygoat/pygoat` or `docker pull pygoat/pygoat:latest`
 3. Run `docker run --rm -p 8000:8000 pygoat/pygoat:latest`
 4. Browse to <http://127.0.0.1:8000> 
-5. Remove existing image using `docker image rm pygoat/pygoat` and pull again incase of any error
+5. Remove existing image using `docker image rm pygoat/pygoat` and pull again in case of any error
 
 ### From Docker-Compose 
 1. Install [Docker](https://www.docker.com)
@@ -106,7 +106,7 @@ docker compose exec web python manage.py populate_challenges
 ## Uninstallation
 
 ### On Debian/Ubuntu Based Systems
-- On Debian/Ubuntu based systems, you can use the `uninstaller.sh` script to uninstall `pygoat` along with all it's dependencies.
+- On Debian/Ubuntu based systems, you can use the `uninstaller.sh` script to uninstall `pygoat` along with all its dependencies.
 - To uninstall `pygoat`, simply run:
 ```bash
 $ bash ./uninstaller.sh
